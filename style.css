@@ -1,7 +1,7 @@
 body {
   margin: 0;
   background-color: #f0f0f0;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
 }
 h1 {
   color: #000080;
@@ -9,14 +9,14 @@ h1 {
 }
 p {
   font-size: 18px;
-  color:#333333;
+  color:#333;
 }
 button {
   background-color: #4CAF50;
-  color: #ffffff;
+  color: #fff;
   padding: 10px 20px;
   border: none;
-  border-radis: 5px;
+  border-radius: 5px;
   cursor: pointer;
 }
 button:hover{
