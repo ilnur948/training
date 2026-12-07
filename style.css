@@ -20,5 +20,5 @@ button {
   cursor: pointer;
 }
 button:hover{
-  background-color: #1de4d8;
+  filter: brightness(0.75);
 }
