@@ -1,4 +1,5 @@
 const button = document.querySelector('button');
+const output = dcoument.querySelector('#output');
 let counter = 0;
 button.addEventListener('click', (event) =>{
   counter +=1;
